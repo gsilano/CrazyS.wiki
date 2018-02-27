@@ -2,7 +2,7 @@ In `.cpp` files, put:
 
 1. The corresponding header
 2. A block of system includes
-3. A block of includes from non-system packages (3rd party, viwls-graph, Eigen, etc)
+3. A block of includes from non-system packages (3rd party, viwls-graph, Eigen, etc.)
 4. A block of includes from this package
 
 Separate the blocks by vspace, and alphabetize within each block. For example, for a file `foo.cpp` in `my-package`:
