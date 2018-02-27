@@ -4,8 +4,7 @@
 namespace -> drone name
 parent_link --> ${namespace}/base_link
 
-
-To choose the IMU parameters see [Kalibr](https://github.com/ethz-asl/kalibr)
+To choose the IMU parameters see the ROS package [Kalibr](https://github.com/ethz-asl/kalibr).
 
 ## Using the IMU Macro
 
