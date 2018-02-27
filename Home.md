@@ -1,6 +1,6 @@
 # CrazyS, Crazyflie Simulator
 
-![CrazyS simulation](https://github.com/ethz-asl/rotors_simulator/wiki/img/rotors_collaboration.png)
+![CrazyS simulation]()
 
 * Installation instructions of specific Gazebo versions and its ROS bindings can be found [here]().
 * Installation instructions of the RotorS simulator can be found [here]().
