@@ -45,7 +45,7 @@ Where 'kinetic' would be changed to your distribution of ROS if different
 
 ### Running CrazyS with virtual joystick
 
-Once all the components are installed and configured, run the following launch file to use RotorS with the virtual joystick:
+Once all the components are installed and configured, run the following launch file to use CrazyS with the virtual joystick:
 
     roslaunch rotors_gazebo mav_with_keyboard.launch
 
