@@ -4,7 +4,7 @@
 namespace -> drone name
 parent_link --> ${namespace}/base_link
 
-To choose the IMU parameters see the ROS package [Kalibr](https://github.com/ethz-asl/kalibr).
+To choose the IMU parameters see the ROS package [Kalibr](https://github.com/ethz-asl/kalibr). Compared to the RotorS IMU plugin, the `measurment_delay` and `measurement_divisor` entries have been added. These values allow you to enter a unit delay while generating data and to set a frequency response of the sensors.
 
 ## Using the IMU Macro
 
@@ -17,6 +17,8 @@ Defined in component_snippets.xacro
       imu_suffix=""
       parent_link="${parent_link}"
       imu_topic="imu"
+      measurement_delay="0"
+      measurement_divisor="1"
       mass_imu_sensor="0.00001"
       gyroscope_noise_density="0.000175"
       gyroscope_random_walk="0.0105"
