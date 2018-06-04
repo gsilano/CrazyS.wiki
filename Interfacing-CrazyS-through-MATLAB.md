@@ -1,4 +1,4 @@
-# RotorS and Matlab
+# CrazyS and Matlab
 
 ## Robotics System Toolbox
 
