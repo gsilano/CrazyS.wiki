@@ -14,4 +14,4 @@ Robotics System Toolbox supports C++ code generation, enabling you to generate a
 
 ## Example Controller
 
-[Here](https://github.com/gsilano/CrazyS/wiki/files/RoboticsSystemToolboxExampleFile.rar) is an example of a file showing how to use the toolbox to control the speed of the aircraft's propeller
+[Here](https://github.com/gsilano/CrazyS/wiki/files/RoboticsSystemToolboxExampleFile.rar) is an example of a file showing how to use the toolbox to control the speed of the aircraft's propellers.
