@@ -2,23 +2,7 @@
 
 ![CrazyS simulation](https://github.com/gsilano/CrazyS/wiki/img/crazyflieHovering.png)
 
-If you are using this simulator within the research for your publication, please cite:
-```
-@INPROCEEDINGS{Silano2018,
-author = {G. Silano and E. Aucone and L. Iannelli},
-booktitle = {2018 26th Mediterranean Conference on Control and Automation (MED)}, 
-title = {CrazyS: a software-in-the-loop platform for the Crazyflie 2.0 nano-quadcopter},
-year = {2018}, 
-volume = {}, 
-number = {}, 
-pages = {352-357}, 
-month = {June},
-keywords = {}, 
-doi = {10.1109/MED.2018.8442759}, 
-ISSN = {2473-3504}, 
-month = {June},
-}
-```
+If you are using this simulator within the research for your publication, please take a look at the [Publications](https://github.com/gsilano/CrazyS/wiki/Publications) page.
 
 * Installation instructions of specific Gazebo versions and its ROS bindings can be found [here](https://github.com/gsilano/CrazyS/wiki/Gazebo-and-Gazebo-Ros-Installation).
 * Installation instructions of the RotorS simulator can be found [here](https://github.com/gsilano/CrazyS/wiki/Setting-up-the-CrazyS-Simulator).
