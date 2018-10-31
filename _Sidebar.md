@@ -1,4 +1,4 @@
-**Home**
+**[[Home]]**
 
 **How to add**
 * [[Adding a Camera to CrazyS]]
