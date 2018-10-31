@@ -22,7 +22,7 @@
 
 **How to develop**
 * [[Include ordering in cpp and header files]]
-* [[Interface CrazyS through MATLAB]] 
+* [[Interfacing CrazyS through MATLAB]] 
 * [[Package Versioning]]
 * [[Software Specifications]]
 * [[Specifying constants and default values]]
