@@ -10,7 +10,7 @@
 * [[Gazebo and Gazebo ROS Installation]]
 * [[Gazebo Topic Naming Conventions]]
 * [[ROS Interface Plugin]]
-Setup virtual keyboard joystick
+* [[Setup virtual keyboard joystick]]
 
 **How to generate**
 * [[Generate an octomap from your world]]
