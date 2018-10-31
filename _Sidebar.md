@@ -20,7 +20,7 @@
 * [[Setting up CrazyS as Fixed Wing HiL Simulation (Pixhawk, Mavros, Mavlink, QGC)]]
 * [[Setting up the CrazyS Simulator]]
 
-**How to develop
+**How to develop**
 * [[Include ordering in cpp and header files]]
 * [[Interface CrazyS through MATLAB]] 
 * [[Package Versioning]]
