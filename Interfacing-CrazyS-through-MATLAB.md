@@ -1,3 +1,5 @@
+# Note: the page is being updated. Further information will be inserted day by day
+
 # CrazyS and Matlab
 
 This wiki section explains how to to use the MathWorks Robotics System Toolbox (RST) to build-up a Software-in-the-loop (SITL) architecture in which control loops (defined in earlier designing phase), implemented through Simulink schemes, running interfaced with Gazebo in charge of simulating the detailed aircraft physical model. 
