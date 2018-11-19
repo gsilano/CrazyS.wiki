@@ -34,7 +34,34 @@ MathWorks [add-ons explore](https://it.mathworks.com/help/robotics/ug/install-ro
 
 ## Data exchanging from Matlab to Gazebo and viceversa
 
+As shown in this [video](https://youtu.be/ZPyMnu7A11s), the communication between Simulink and Gazebo needs to be synchronized via Gazebo services (```unpause``` and ```pause physics```) that run and stop the simulation so to avoid data losses and system instabilities. When the scheme runs in synchronization mode, the client (Matlab) is in charge of deciding when the next step should be triggered by making the server (Gazebo) advance the simulation. In this way, it is avoided any possible synchronization/communication issue arising from a real implementation of a cyber-physical system. When the control strategy is sufficiently investigated and verified, all implementation issues can be modeled and/or taken into account thus removing the artificial synchronization and proceeding with the coding for implementing the control strategy on middleware like ROS or even on a real-time operating system (OS).
 
+Below the launch code (specifically the ```crazyflie_without_controller.launch```) employed to link Matlab/Simulink with ROS and Gazebo, is reported. Such code starts the server (Gazebo) that simulates the Crazyflie dynamics and sensors. Then, Gazebo goes in standby waiting for the Simulink scheme implementing the controller. It will be in charge to run and pause the physical engine computations in order to simulate the controlled scenario.
+
+```
+<launch>
+<arg name="mav_name" default="crazyflie2"/>
+<arg name="world_name" default="basic"/>
+<arg name="enable_logging" default="false" />
+<arg name="enable_ground_truth" default="true" />
+<arg name="enable_state_estimator" default="false" />
+<arg name="log_file" default="$(arg mav_name)" />
+<arg name="paused" value="true"/>
+<arg name="debug" default="false"/>
+<arg name="gui" default="true"/>
+<arg name="verbose" default="false"/>
+
+<env name="GAZEBO_MODEL_PATH" value="${GAZEBO_MODEL_PATH}:$(find rotors_gazebo)/models"/>
+<env name="GAZEBO_RESOURCE_PATH" value="${GAZEBO_RESOURCE_PATH}:$(find rotors_gazebo)/models"/>
+<include file="$(find gazebo_ros)/launch/empty_world.launch">
+    <arg name="world_name" value="$(find rotors_gazebo)/worlds/$(arg world_name)_crazyflie.world" />
+    <arg name="debug" value="$(arg debug)" />
+    <arg name="paused" value="$(arg paused)"/>
+    <arg name="gui" value="$(arg gui)" />
+    <arg name="verbose" value="$(arg verbose)"/>
+</include>
+</launch>
+```
 
 
 ## Example Controller
