@@ -13,11 +13,11 @@ The entire process (described in this page) has been tested with the 2017b relea
 
 ## Robotics System Toolbox
 
-As described in [1](https://it.mathworks.com/products/robotics.html), the MathWorks Robotics System Toolbox™ provides algorithms and hardware connectivity for developing autonomous robotics applications for aerial and ground vehicles, manipulators, and humanoid robots.
+As described in [[1]](https://it.mathworks.com/products/robotics.html), the MathWorks Robotics System Toolbox™ provides algorithms and hardware connectivity for developing autonomous robotics applications for aerial and ground vehicles, manipulators, and humanoid robots.
 
 The system toolbox provides an interface between MATLAB® and Simulink® and the Robot Operating System (ROS) that enables to test and verify applications on ROS-enabled robots and robot simulators such as Gazebo. It includes examples showing how to work with virtual robots in Gazebo and with actual ROS-enabled robots.
 
-Therefore, the Simulink schemes employed during the simulation can be easily transformed making them compatible with RTS blocks. Starting from that schemes (the download link is reported in the Section [Example Controller](#Examples-Controller), the feedback loops are replaced by RST blocks implementing the publish/subscribe paradigm dealing with ROS topics, as depicted in Figure 1 and described in [2](https://it.mathworks.com/help/robotics/examples/feedback-control-of-a-ros-enabled-robot.html). Instead, the robot dynamics (the Crazyflie in the case of study) is provided by Gazebo (when simulating the robots in a virtual reality environment) or the real platform.
+Therefore, the Simulink schemes employed during the simulation can be easily transformed making them compatible with RTS blocks. Starting from that schemes (the download link is reported in the Section [Example Controller](#Examples-Controller), the feedback loops are replaced by RST blocks implementing the publish/subscribe paradigm dealing with ROS topics, as depicted in Figure 1 and described in [[2]](https://it.mathworks.com/help/robotics/examples/feedback-control-of-a-ros-enabled-robot.html). Instead, the robot dynamics (the Crazyflie in the case of study) is provided by Gazebo (when simulating the robots in a virtual reality environment) or the real platform.
 
 In CrazyS, the drone dynamics come from the sensors data, while the controller outputs (actuators commands) are sent by the modified Simulink scheme to the detailed physical model in the virtual scenario (Gazebo).
 
