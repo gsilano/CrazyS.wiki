@@ -1,5 +1,3 @@
-# Note: the page is being updated. Further information will be inserted day by day
-
 # CrazyS and Matlab
 
 This wiki section explains how to to use the MathWorks Robotics System Toolbox (RST) to build-up a Software-in-the-loop (SITL) architecture in which Simulink schemes of control loops (defined in earlier designing phase) are reused and interfaced to Gazebo in order to simulate the detailed aircraft physical model.
@@ -19,6 +17,15 @@ As described [here](https://it.mathworks.com/products/robotics.html), the MathWo
 
 The system toolbox provides an interface between MATLAB® and Simulink® and the Robot Operating System (ROS) that enables to test and verify applications on ROS-enabled robots and robot simulators such as Gazebo. It includes examples showing how to work with virtual robots in Gazebo and with actual ROS-enabled robots.
 
+Starting from the simulation scheme (the download link is reported in the [Section Example Controller](##Example-Controller), the feedback loops are replaced by RST blocks implementing the publish/subscribe paradigm dealing with ROS topics, as depicted in the Figure 1. The Gazebo plugins will provide the sensors data, while the controller outputs (actuators commands) will be sent to the detailed physical model in the virtual scenario.
+
+![Figua 1](https://github.com/gsilano/CrazyS/wiki/img/RST-Simulink-Scheme.png)
+
+In Figure 1, the simulink control scheme by using RST blocks is depicted. The red box highlights the block implementing
+the ROS topic subscription to the sensors values, while the green box indicates the block in charge to publish the propellers angular velocity.
+
+Therefore, the physical model, that was present in the Simulink scheme when simulating the controlled drone dynamics in Matlab, can be removed. Although now the simulation is based on the phsyical engine of Gazebo and runs through the ROS middleware, any change or modification of the control law is limited to standard Simulink blocks at a higher abstraction level.
+
 Robotics System Toolbox supports C++ code generation, enabling to generate a ROS node from a Simulink model and 
 automatically deploy it to a ROS network. Furthermore, the support for Simulink external mode lets view signals and change parameters while the deployed model is running.
 
@@ -27,9 +34,6 @@ MathWorks [add-ons explore](https://it.mathworks.com/help/robotics/ug/install-ro
 
 ## Data exchanging from Matlab to Gazebo and viceversa
 
-Starting from the simulation scheme (the download link is reported in the [Section Example Controller](##Example-Controller), the feedback loops are replaced by RST blocks implementing the publish/subscribe paradigm dealing with ROS topics, as depicted in the Figure 1. The Gazebo plugins will provide the sensors data, while the controller outputs (actuators commands) will be sent to the detailed physical model in the virtual scenario.
-
-![Figua 1](https://github.com/gsilano/CrazyS/wiki/img/RST-Simulink-Scheme.png)
 
 
 
