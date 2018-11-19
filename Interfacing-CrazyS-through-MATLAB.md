@@ -2,13 +2,14 @@
 
 # CrazyS and Matlab
 
-This wiki section explains how to to use the MathWorks Robotics System Toolbox (RST) to build-up a Software-in-the-loop (SITL) architecture in which control loops (defined in earlier designing phase), implemented through Simulink schemes, running interfaced with Gazebo in charge of simulating the detailed aircraft physical model. 
+This wiki section explains how to to use the MathWorks Robotics System Toolbox (RST) to build-up a Software-in-the-loop (SITL) architecture in which Simulink schemes of control loops (defined in earlier designing phase) are reused and interfaced to Gazebo in order to simulate the detailed aircraft physical model.
 
 ## Motivations
 
-The SITL infrastructure allows in a few steps to compare the simulation results (that come from the interaction between Simulink and Gazebo) with the outcomes of the implemented model in Matlab/Simulink (both the model and the control are carried out only in Matlab). In this way, implementation details like controller discretization, concurrency, timing issues (the sensors' frequency response may be different from the design phase due to the scenario more close to reality), can be isolated by looking at the Matlab/Simulink results and, furthermore, their effects can be investigated by considering the Gazebo simulations.
+The SITL infrastructure allows in a few steps to compare the results obtained from the interaction between Simulink schemes (controller) and Gazebo (physics) with the outcomes of the system completely implemented in Matlab/Simulink (both physical model and controller). In this way, implementation details like controller discretization, concurrency, timing issues, can be isolated when looking at the Matlab/Simulink platform only, while their effects can be investigated by considering the
+Simulink and Gazebo simulations. 
 
-Therefore, the RST allows in an easy way to test and verify the behavior of the flight control system, by comparing and evaluating different control strategies, making possible to come back to the design phase before implementing the corresponding ROS code. Such procedure saves time in the development of the possible non-working code.
+Therefore, the RST allows in an easy way to test and verify the behavior of the flight control system, by comparing and evaluating different control strategies, making possible to come back easily to the control design phase (whose output are usually the Simulink schemes) before implementing the ROS code. Such approach saves time in the development of possible problematic code and fulfills requirements of modern embedded systems development based on the well-known V-cycle.
 
 The entire process has been tested with the 2017b release of Matlab, but it is compatible with any Matlab release successive to 2015a. The code (available here) is specific for CrazyS, but it can be easily and quickly customized to work with any aircraft in the simulation framework.
 
@@ -16,12 +17,13 @@ The entire process has been tested with the 2017b release of Matlab, but it is c
 
 As described [here](https://it.mathworks.com/products/robotics.html), the MathWorks Robotics System Toolbox™ provides algorithms and hardware connectivity for developing autonomous robotics applications for aerial and ground vehicles, manipulators, and humanoid robots.
 
-The system toolbox provides an interface between MATLAB® and Simulink® and the Robot Operating System (ROS) that enables you to test and verify applications on ROS-enabled robots and robot simulators such as Gazebo. It includes examples showing how to work with virtual robots in Gazebo and with actual ROS-enabled robots.
+The system toolbox provides an interface between MATLAB® and Simulink® and the Robot Operating System (ROS) that enables to test and verify applications on ROS-enabled robots and robot simulators such as Gazebo. It includes examples showing how to work with virtual robots in Gazebo and with actual ROS-enabled robots.
 
-Robotics System Toolbox supports C++ code generation, enabling you to generate a ROS node from a Simulink model and automatically deploy it to a ROS network. Support for Simulink external mode lets you view signals and change parameters while your deployed model is running.
+Robotics System Toolbox supports C++ code generation, enabling to generate a ROS node from a Simulink model and 
+automatically deploy it to a ROS network. Furthermore, the support for Simulink external mode lets view signals and change parameters while the deployed model is running.
 
 Although RST is available from the 2015a release of Matlab, it does not support all types of ROS messages, such as ```mav msgs/Actuators``` (employed in RotorS, and, thus, in CrazyS, to send the propellers angular velocities to the Gazebo physics engine). The issue can be partially overcome by installing a suitable add-ons ```roboticsAddons```, hosted on the
-MathWorks add-ons explore [72], and by creating the custom messages starting from the properly ROS package [73].
+MathWorks [add-ons explore](https://it.mathworks.com/help/robotics/ug/install-robotics-system-toolbox-support-packages.html), and by [creating the custom messages](https://it.mathworks.com/help/robotics/ug/create-custom-messages-from-ros-package.html) starting from the properly ROS package. Indeed, the toolbox supports the forwarding of custom messages only via Matlab scripts. Therefore, the Simulink schemes have to be adapted and integrated with Matlab scripts for exchanging data and commands with ROS and Gazebo.
 
 ## Sending Commands through Matlab
 
