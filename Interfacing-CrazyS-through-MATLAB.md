@@ -63,6 +63,6 @@ Below the launch code (specifically the ```crazyflie_without_controller.launch``
 ```
 
 
-## Example Controller
+## Examples Controller
 
 [Here](https://github.com/gsilano/CrazyS/wiki/files/RoboticsSystemToolboxExampleFile.rar) is an example of a file showing how to use the toolbox to control the speed of the aircraft's propellers. Instead, [here](https://github.com/gsilano/CrazyS/wiki/files/CrazyflieController_RST.rar) the scheme employed to interface Matlab/Simulink with Gazebo in order to control the drone dynamics in the hovering example
