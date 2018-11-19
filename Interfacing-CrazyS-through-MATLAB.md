@@ -72,7 +72,12 @@ Below the launch code (specifically the ```crazyflie_without_controller.launch``
 
 ## Tips and tricks when using Windows
 
-An unofficial procedure allows installing ROS custom messages without using the suitable add-ons. First, download the messages from the [link](https://github.com/gsilano/CrazyS/wiki/files/customMessages.rar) and extract the archive content in the MATLAB workspace. Later, move into the folder: ```C\Users\$PCUserName\AppData\Roaming\MathWorks\MATLAB\$releaseSoftware```, where ```$PCUserName``` and ```$releaseSoftware``` are the pc username and the release software of MATLAB, respectively. In the case that more than one release of MATLAB is installed on the pc, you should choose which one would like to enable.
+**An unofficial procedure to install ROS custom messages without using the suitable add-ons**. First, download the messages from the [link](https://github.com/gsilano/CrazyS/wiki/files/customMessages.rar) and extract the archive content in the Matlab workspace. Later, move into the folder:
+
+```
+C\Users\$PCUserName\AppData\Roaming\MathWorks\MATLAB\$releaseSoftware```,
+
+where ```$PCUserName``` and ```$releaseSoftware``` are the pc username and the release software of MATLAB, respectively. In the case that more than one release of Matlab is installed on the pc, you should choose which one would like to enable.
 
 Into the folder, create a ```txt``` file and rename it as ```javaclasspath.txt```. Later, copy and paste the following lines:
 
@@ -89,4 +94,10 @@ addpath('C:\Users\$PCUserName\Documents\MATLAB\customMessages\matlab_gen\msggen'
 savepath
 ```
 
-To complete the procedure, MATLAB has to be restarted.
+To complete the procedure, Matlab has to be restarted.
+
+To enable the communication between Matlab and Gazebo, the ```hosts``` file in ```C:\Windows\System32\drivers\etc``` has to be modified by adding the line:
+
+```
+IP_OF_THE_LINUX_MACHINE (where Gazebo is hosted) NAME_OF_THE_LINUX_MACHINE
+```
