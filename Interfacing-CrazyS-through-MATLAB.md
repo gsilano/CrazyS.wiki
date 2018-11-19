@@ -30,6 +30,7 @@ automatically deploy it to a ROS network. Furthermore, the support for Simulink 
 
 Although RST is available from the 2015a release of Matlab, it does not support all types of ROS messages, such as ```mav msgs/Actuators``` (employed in RotorS, and, thus, in CrazyS, to send the propellers angular velocities to the Gazebo physics engine). The issue can be partially overcome by installing a suitable add-ons ```roboticsAddons```, hosted on the
 MathWorks [add-ons explore](https://it.mathworks.com/help/robotics/ug/install-robotics-system-toolbox-support-packages.html), and by [creating the custom messages](https://it.mathworks.com/help/robotics/ug/create-custom-messages-from-ros-package.html) starting from the properly ROS package. Indeed, the toolbox supports the forwarding of custom messages only via Matlab scripts. Therefore, the Simulink schemes have to be adapted and integrated with Matlab scripts for exchanging data and commands with ROS and Gazebo.
+All the necessary messages to start a connect between Matlab and Gazebo exchanging data and commands are downloadable [here](https://github.com/gsilano/CrazyS/wiki/files/customMessages.rar)
 
 ## Data exchanging from Matlab to Gazebo and viceversa
 
