@@ -23,7 +23,7 @@
 **How to develop**
 * [[Include ordering in cpp and header files]]
 * [[Interfacing CrazyS through MATLAB]] 
-* [[Interfacing CrazyS with TraviS]] 
+* [[Interfacing CrazyS with TravisCI]] 
 * [[Package Versioning]]
 * [[Software Specifications]]
 * [[Specifying constants and default values]]
