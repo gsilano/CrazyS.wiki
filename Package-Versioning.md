@@ -8,3 +8,4 @@ Package versions convension:
 - `3.xx.xx` for ROS jade   (gazebo5)
 - `4.xx.xx` for ROS kinetic (gazebo7)
 - `5.xx.xx` for ROS lunar (gazebo7)
+- `6.xx.xx` forROS Melodic (gazebo9)
