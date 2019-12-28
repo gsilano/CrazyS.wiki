@@ -104,3 +104,7 @@ To complete the procedure, Matlab has to be restarted.
 ```
 IP_OF_THE_LINUX_MACHINE (where Gazebo is hosted) NAME_OF_THE_LINUX_MACHINE
 ```
+
+# Contributors
+* Giuseppe Silano
+* [Antonio Bono](https://github.com/antbono)
