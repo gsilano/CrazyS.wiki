@@ -70,6 +70,8 @@ Below the launch code (specifically the ```crazyflie_without_controller.launch``
 
 [Here](https://github.com/gsilano/CrazyS/wiki/files/RoboticsSystemToolboxExampleFile.rar) there is an example file showing how to use the Robotics System Toolbox to control the propellers angular velocity of a generic aircraft described in RotorS. Instead, [here](https://github.com/gsilano/CrazyS/wiki/files/CrazyflieController_RST.rar) the scheme employed to interface Matlab/Simulink with Gazebo and to control the drone dynamics in the hovering example.
 
+> Note: as suggested in [#19](https://github.com/gsilano/CrazyS/issues/19), the above file has some bugs and typos fixed [in this version](https://github.com/gsilano/CrazyS/wiki/files/CrazyflieController_RST.zip).
+
 ## Tips and tricks when using Windows
 
 **An unofficial procedure to install ROS custom messages without using the suitable add-ons**. First, download the messages from the [link](https://github.com/gsilano/CrazyS/wiki/files/customMessages.rar) and extract the archive content in the Matlab workspace. Later, move into the folder:
