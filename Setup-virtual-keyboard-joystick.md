@@ -1,4 +1,4 @@
-In order to create a virtual keyboard joystick we utilize the Python-uinput package (https://github.com/devbharat/python-uinput).
+In order to create a virtual keyboard joystick, we utilize the Python-uinput package (https://github.com/devbharat/python-uinput).
 
 ### Install Python-uinput
 
@@ -43,10 +43,16 @@ Depending on your ROS configuration, you might have to install the joystick pack
 
 Where 'kinetic' would be changed to your distribution of ROS if different
 
-### Running CrazyS with virtual joystick
+### Running CrazyS with a virtual joystick
 
 Once all the components are installed and configured, run the following launch file to use CrazyS with the virtual joystick:
 
     roslaunch rotors_gazebo mav_with_keyboard.launch
 
 You might have to un-pause the simulation to be able to fly.
+
+### Running CrazyS with a real joystick
+
+The package also provides a launch file for piloting the Crazyflie using a PC joystick. To run the simulation simple copy and paste the command in the following in a terminal window
+
+    roslaunch rotors_gazebo crazyflie2_with_joy.launch
