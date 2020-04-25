@@ -73,6 +73,6 @@ $ sudo apt upgrade
 
 **TO BE COMPLETED**
 
-# Contributors
+## Contributors
 * [Giuseppe Silano](https://giuseppesilano.net/)
 * [KomaGR]()
