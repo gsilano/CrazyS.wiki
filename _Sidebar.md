@@ -12,6 +12,9 @@
 * [[ROS Interface Plugin]]
 * [[Setup virtual keyboard joystick]]
 
+**How to install**
+* [[CrazyS on Arch Linux with ROS Melodic and Gazebo 10]]
+
 **How to generate**
 * [[Generate an octomap from your world]]
 * [[Generate your own Worlds]]
