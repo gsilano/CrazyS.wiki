@@ -1,6 +1,11 @@
 Within your `<world_name>.world` file you should have the following line in between your `<world>..</world>` tags, which loads the octomap plugin.
 
-    <plugin name='gazebo_octomap' filename='librotors_gazebo_octomap_plugin.so'/>
+```xml
+<plugin name='gazebo_octomap' filename='librotors_gazebo_octomap_plugin.so'>
+  <octomapPubTopic>world/octomap</octomapPubTopic>
+  <octomapServiceName>world/get_octomap</octomapServiceName>
+</plugin>
+```
 
 Then you can make a service call as follows, to create an octomap.
 
