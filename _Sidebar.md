@@ -27,6 +27,7 @@
 * [[Include ordering in cpp and header files]]
 * [[Interfacing CrazyS through MATLAB]] 
 * [[Interfacing CrazyS with TravisCI]] 
+* [[Interfacing CrazyS with GitHub Action]] 
 * [[Package Versioning]]
 * [[Software Specifications]]
 * [[Specifying constants and default values]]
