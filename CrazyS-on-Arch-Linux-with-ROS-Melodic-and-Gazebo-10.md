@@ -69,6 +69,8 @@ cd ~/catkin_wc
 ln -s build/rotors_gazebo_plugins/libmav_msgs.so devel/lib/libmav_msgs.so
 ```
 
+As pointed out by @dbenders1, a more elegant solution to solve the problem is described at [this link](https://answers.ros.org/question/224698/what-causes-a-library-so-to-be-copied-to-devellib/?answer=224714#post-id-224714). Therefore, it would be sufficient to simply reorder the contents of the `CMakeList.txt` file.
+
 #### Dependency on an older library version
 Arch Linux is a rolling release. If any other shared libraries cannot be located it is quite possible that they have been updated while some other dependency still depends on the previous version. In such cases, it is common to create a soft link in place of the previous version. Below an example of the process for `libopencv_imgproc.so`. The system has version 4.3 while the binary is looking for 4.2.
 
@@ -87,3 +89,4 @@ $ yay -S $(yay -Ssq ros-melodic-)   # Then, install
 ## Contributors
 * [Giuseppe Silano](https://giuseppesilano.net/)
 * [Orestis Kaparounakis](https://github.com/KomaGR)
+* [dbenders1](https://github.com/dbenders1)
