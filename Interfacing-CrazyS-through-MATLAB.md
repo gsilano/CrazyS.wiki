@@ -71,7 +71,7 @@ Below the launch code (specifically the ```crazyflie_without_controller.launch``
 
 > Note: as suggested in [#19](https://github.com/gsilano/CrazyS/issues/19), the above file has some bugs and typos fixed [in this version](https://github.com/gsilano/CrazyS/wiki/files/CrazyflieController_RST.zip).
 
-A [MATLAB script]((https://github.com/gsilano/CrazyS/wiki/files/matlab_lee_controller.zip) implementing [Lee's Geometric Controller](https://arxiv.org/pdf/1003.2005.pdf) has been also implemented. Thanks to [Stefano Grossi](https://www.linkedin.com/in/stefano-grossi-5a77a0217/?originalSubdomain=it) for this effort. I would also thank [Lorenzo Sabattini](http://www.arscontrol.unimore.it/site/home/people/lorenzo-sabattini.html), [Federico Pratissoli](http://personale.unimore.it/rubrica/pubblicazioni/fpratissoli), and [Beatrice Capelli](http://personale.unimore.it/rubrica/dettaglio/183683) for their support in Stefano's master thesis.
+A [MATLAB script](https://github.com/gsilano/CrazyS/wiki/files/matlab_lee_controller.zip) implementing [Lee's Geometric Controller](https://arxiv.org/pdf/1003.2005.pdf) has been also implemented. Thanks to [Stefano Grossi](https://www.linkedin.com/in/stefano-grossi-5a77a0217/?originalSubdomain=it) for this effort. I would also thank [Lorenzo Sabattini](http://www.arscontrol.unimore.it/site/home/people/lorenzo-sabattini.html), [Federico Pratissoli](http://personale.unimore.it/rubrica/pubblicazioni/fpratissoli), and [Beatrice Capelli](http://personale.unimore.it/rubrica/dettaglio/183683) for their support in Stefano's master thesis.
 
 ## Tips and tricks when using Windows
 
