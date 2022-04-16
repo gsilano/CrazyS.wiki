@@ -106,6 +106,10 @@ To complete the procedure, Matlab has to be restarted.
 IP_OF_THE_LINUX_MACHINE (where Gazebo is hosted) NAME_OF_THE_LINUX_MACHINE
 ```
 
+## Useful links
+
+* [Controlling actuator velocities using simulink blocks - ETH RotorS](https://github.com/ethz-asl/rotors_simulator/issues/487#issuecomment-1100565187)
+
 ## Contributors
 * Giuseppe Silano
 * [Antonio Bono](https://github.com/antbono)
