@@ -1,53 +1,22 @@
-This is a basic installation setup, including the `indigo`-version of Gazebo (2.2.3), if you want a newer version please refer to [this](https://github.com/gsilano/CrazyS/wiki/Gazebo-and-Gazebo-Ros-Installation) installation guide of specific Gazebo versions with the suiting ros-bindings.
+The installation steps depend on the ROS version. Pick the branch from the table in [[Software Specifications]] and follow the matching instructions:
 
-1. Install and initialize ROS indigo desktop full, additional ROS packages, catkin-tools, and wstool:
+* **ROS 2 Jazzy, Ubuntu 24.04**: see [[CrazyS on ROS 2 Jazzy and Gazebo Harmonic]] or the [README of the `dev/ros2-jazzy` branch](https://github.com/gsilano/CrazyS/tree/dev/ros2-jazzy#readme).
+* **ROS Noetic, Melodic or Kinetic**: see the installation sections of the [README](https://github.com/gsilano/CrazyS#readme) on `master`. They list the apt packages, the branch of CrazyS and the branch of `gsilano/mav_comm` to use for each Ubuntu version.
+* **Arch Linux with ROS Melodic**: see [[CrazyS on Arch Linux with ROS Melodic and Gazebo 10]].
 
-  ```
-  $ sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu `lsb_release -sc` main" > /etc/apt/sources.list.d/ros-latest.list'
-  $ wget http://packages.ros.org/ros.key -O - | sudo apt-key add -
-  $ sudo apt-get update
-  $ sudo apt-get install ros-indigo-desktop-full ros-indigo-joy ros-indigo-octomap-ros python-wstool python-catkin-tools protobuf-compiler
-  $ sudo rosdep init
-  $ rosdep update
-  $ source /opt/ros/indigo/setup.bash
+The ROS 1 steps are always the same:
+
+1. install ROS (`desktop-full`) and the extra packages listed in the README;
+2. create a catkin workspace and clone the right branches of CrazyS and `gsilano/mav_comm` into `src`;
+3. build with `catkin build` (from `python-catkin-tools`, or `python3-catkin-tools` on Noetic);
+4. source `devel/setup.bash`, for example from your `.bashrc`.
+
+`mav_comm` must come from the `gsilano` fork, not from `ethz-asl`: CrazyS uses messages (such as `DroneState`) that exist only in the fork.
+
+To check the installation, launch the hovering example:
+
+```console
+$ roslaunch rotors_gazebo crazyflie2_hovering_example.launch
 ```
-2. If you don't have ROS workspace yet you can do so by
 
-  ```
-  $ mkdir -p ~/catkin_ws/src
-  $ cd ~/catkin_ws/src
-  $ catkin_init_workspace  # initialize your catkin workspace
-  $ wstool init
-  ```
-  > **Note** for setups with multiple workspaces please refer to the official documentation at http://docs.ros.org/independent/api/rosinstall/html/ by replacing `rosws` by `wstool`.
-3. Get the simulator and additional dependencies
-
-  ```
-  $ cd ~/catkin_ws/src
-  $ git clone git@github.com:gsilano/CrazyS.git
-  $ git clone git@github.com:ethz-asl/mav_comm.git
-  $ git clone git@github.com:ethz-asl/glog_catkin.git
-  $ git clone git@github.com:catkin/catkin_simple.git
-  ```
-  > **Note** if you want to use `wstool` you can replace the above commands with
-    ```
-    wstool set --git local_repo_name git@github.com:organization/repo_name.git
-    ```
-    and then do
-    ```
-    wstool update
-    ```
-4. Build your workspace with `python_catkin_tools` (therefore you need `python_catkin_tools`)
-
-  ```
-  $ cd ~/catkin_ws/
-  $ catkin init  # If you haven't done this before.
-  $ catkin build
-  ```
-
-5. Add sourcing to your `.bashrc` file
-
-  ```
-  $ echo "source ~/catkin_ws/devel/setup.bash" >> ~/.bashrc
-  $ source ~/.bashrc
-  ```
+The old instructions for Ubuntu 14.04 and ROS Indigo have been removed, as that setup is no longer supported.

@@ -1,3 +1,5 @@
+> **Note** This page describes the TravisCI setup used in the early versions of CrazyS. It is kept for reference only: the repository now uses GitHub Actions, see [[Interfacing CrazyS with GitHub Action]].
+
 In this wiki section is illustrated the employed solution to link the continuous integration (CI) open-source platform [TravisCI](https://travis-ci.org/) with the CrazyS repository. Moreover, it is described the corresponding advantages that a CI system may give when developing a ROS component like CrazyS.
 
 In the Listing below is reported the script used to configure the CrazyS repository with TravisCI. The code is based on an existing [open-source project](https://github.com/felixduvallet/ros-travis-integration) and has been customized to make it compatible with the Kinetic Kame distro of ROS. 

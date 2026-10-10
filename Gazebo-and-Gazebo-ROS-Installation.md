@@ -1,14 +1,18 @@
 # Gazebo
 ## Installation
-Gazebo version 2.2.3 gets directly installed with the `ros-indigo-desktop-full` package.
-If you want a more recent version you can install it directly according to the documentation on:
+Each CrazyS branch uses the Gazebo version that comes with its ROS distribution, so in most cases there is nothing to install by hand:
 
-http://gazebosim.org/tutorials?tut=install_ubuntu&cat=install
+| ROS | Gazebo | How it is installed |
+|---|---|---|
+| Kinetic (`master`) | 7 | with `ros-kinetic-desktop-full` |
+| Kinetic (`dev/gazebo9`) | 9 | from `packages.osrfoundation.org`, with `ros-kinetic-gazebo9-ros-pkgs` |
+| Melodic | 9 | with `ros-melodic-desktop-full` |
+| Noetic | 11 | with `ros-noetic-desktop-full` |
+| ROS 2 Jazzy | Harmonic | with `ros-jazzy-ros-gz` |
 
-and for the ros binding:
+To use a different Gazebo classic version with ROS 1, follow the official guides on installing [Gazebo classic](https://classic.gazebosim.org/tutorials?tut=install_ubuntu&cat=install) and its [ROS wrappers](https://classic.gazebosim.org/tutorials?tut=ros_wrapper_versions&cat=connect_ros). Gazebo 9 on Kinetic, used by `dev/gazebo9`, is installed this way.
 
-http://gazebosim.org/tutorials/?tut=ros_wrapper_versions#UsingaspecificGazeboversionwithROS
-
+The checks below apply to the ROS 1 branches. For ROS 2 see [[CrazyS on ROS 2 Jazzy and Gazebo Harmonic]].
 
 ## Check if installation succeeded
 
