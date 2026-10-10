@@ -79,7 +79,7 @@ The values of the paper were scaled by the mass (position and velocity gains) an
 ## Implementation notes
 
 * The paper uses a z-down inertial frame. The code is written directly in the ROS/Gazebo frames (world ENU, body FLU), so odometry and reference are used as they are.
-* Velocity, acceleration, jerk and snap of the reference, and the derivatives of the drone velocity, are computed with dirty derivatives `s / (tau s + 1)` discretized with Tustin (`tau` = 0.05 s for the first derivatives, 0.10 s for the higher ones). They assume a constant sampling time, so the controller runs on a 100 Hz timer and not in the odometry callback.
+* Velocity, acceleration, jerk and snap of the reference, and the derivatives of the drone velocity, are computed with dirty derivatives `s / (tau s + 1)` discretized with Tustin (`tau` = 0.05 s for the first derivatives, 0.10 s for the higher ones). Each filter uses the time between its samples, read from the message time stamps. The control law runs every Ts = 10 ms of simulation time: the node counts the time stamps of the odometry (1 kHz) and computes a new command every tenth message. A ROS timer would be simpler, but when the computer is loaded it drifts with respect to the simulation time, and the fourth order derivatives of the reference amplify that error.
 * The allocation matrix comes from the rotor layout of `crazyflie2.xacro`. When a motor saturates, all four speeds are shifted by the same amount so that the moments are preserved.
 * The controller has no integral action. With the default CrazyS propeller model (`forster_parameters:=false`) the rotor drag coefficient is about 75 times larger than Forster's, and the drone lags behind the reference. Use the Forster coefficients, as in the thesis.
 
@@ -92,7 +92,7 @@ With the Forster coefficients (ROS Noetic, Gazebo 11):
 | hovering | 7 cm (altitude overshoot) | 1 mm |
 | linear, linear_polynomial | 10 cm | 1 mm |
 | semicircle, semicircle_polynomial | 11 cm | 1 mm |
-| swarm | 20 cm (altitude, fastest part of the arc) | 1 mm |
+| swarm (three drones) | 9 cm | 1 mm |
 
 ## History
 
