@@ -16,6 +16,7 @@
 * [[Setup virtual keyboard joystick]]
 
 **How to install**
+* [[CrazyS on ROS 2 Jazzy and Gazebo Harmonic]]
 * [[CrazyS on Arch Linux with ROS Melodic and Gazebo 10]]
 
 **How to generate**

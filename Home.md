@@ -8,6 +8,7 @@ If you are using this simulator within the research for your publication, please
 * Installation instructions of the RotorS simulator can be found [here](https://github.com/gsilano/CrazyS/wiki/Setting-up-the-CrazyS-Simulator).
 
 * The [Lee geometric controller](https://github.com/gsilano/CrazyS/wiki/Lee-geometric-controller) page explains how to fly the Crazyflie along custom trajectories.
+* [CrazyS on ROS 2 Jazzy and Gazebo Harmonic](https://github.com/gsilano/CrazyS/wiki/CrazyS-on-ROS-2-Jazzy-and-Gazebo-Harmonic) covers the ROS 2 version on the `dev/ros2-jazzy` branch.
 
 # For Developers
 
