@@ -1,5 +1,8 @@
 **[[Home]]**
 
+**Controllers**
+* [[Lee geometric controller]]
+
 **How to add**
 * [[Adding a Camera to CrazyS]]
 * [[Adding a custom wind field to your world]]

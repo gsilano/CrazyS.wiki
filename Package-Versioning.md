@@ -9,3 +9,4 @@ Package versions convention:
 - `4.xx.xx` for ROS kinetic (gazebo7)
 - `5.xx.xx` for ROS kinetic (gazebo9)
 - `6.xx.xx` for ROS melodic (gazebo9)
+- `7.xx.xx` for ROS noetic (gazebo11)

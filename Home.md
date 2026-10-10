@@ -7,6 +7,8 @@ If you are using this simulator within the research for your publication, please
 * Installation instructions of specific Gazebo versions and its ROS bindings can be found [here](https://github.com/gsilano/CrazyS/wiki/Gazebo-and-Gazebo-Ros-Installation).
 * Installation instructions of the RotorS simulator can be found [here](https://github.com/gsilano/CrazyS/wiki/Setting-up-the-CrazyS-Simulator).
 
+* The [Lee geometric controller](https://github.com/gsilano/CrazyS/wiki/Lee-geometric-controller) page explains how to fly the Crazyflie along custom trajectories.
+
 # For Developers
 
 * [Gazebo Topic Naming Conventions](https://github.com/gsilano/CrazyS/wiki/Gazebo-Topic-Naming-Conventions)
