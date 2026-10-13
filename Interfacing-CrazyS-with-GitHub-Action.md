@@ -18,13 +18,13 @@ Each workflow runs:
 
 The ROS 1 workflows install ROS and the dependencies with apt, fetch the branch and `gsilano/mav_comm`, and run `catkin build`. The ROS 2 workflow runs `colcon build` and then `colcon test`, which also runs the unit tests of the controllers.
 
-The badges in the README of `master` show the state of each branch.
+The READMEs of `master` and `dev/ros2-jazzy` show a badge for each branch.
 
 ## Weekly check
 
-A branch that nobody touches can still break: an apt package changes, a snapshot disappears, a Docker image is updated. For this reason `master` also has `weekly.yml`, which runs every Monday at 03:00 UTC and calls the five workflows above, each one on its own branch. It can be started by hand from the Actions tab as well.
+A branch that nobody touches can still break: an apt package changes, a snapshot disappears, a Docker image is updated. For this reason there is also `weekly.yml`, which runs every Monday at 03:00 UTC and calls the five workflows above, each one on its own branch. It can be started by hand from the Actions tab as well.
 
-The weekly check lives on `master` because GitHub runs scheduled workflows only on the default branch. It does not duplicate the build steps: it calls each branch's workflow through `workflow_call` and passes the branch to build in the `ref` input.
+GitHub runs scheduled workflows only on the default branch of the repository, so `weekly.yml` is kept on both `master` and `dev/ros2-jazzy`: the check keeps running whichever of the two is the default. It does not duplicate the build steps: it calls each branch's workflow through `workflow_call` and passes the branch to build in the `ref` input.
 
 ## Why containers
 
@@ -37,7 +37,7 @@ Kinetic and Melodic are end-of-life and their packages have been removed from `p
 ## Changing a workflow
 
 * Edit the workflow on the branch it builds. A change on `dev/ros-noetic` only affects the Noetic build.
-* If a new release branch is added, give it its own workflow (copy the closest one), add a job to `weekly.yml` on `master` and a badge to the README.
+* If a new release branch is added, give it its own workflow (copy the closest one), add a job to `weekly.yml` (on both `master` and `dev/ros2-jazzy`) and a badge to the READMEs of both branches.
 * The containers only compile the code (and, for ROS 2, run the unit tests). They do not run the simulation.
 
 The older TravisCI setup is described in [[Interfacing CrazyS with TravisCI]] and is kept only for reference.

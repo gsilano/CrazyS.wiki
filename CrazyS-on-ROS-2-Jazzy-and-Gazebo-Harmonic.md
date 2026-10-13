@@ -40,6 +40,6 @@ Only the Crazyflie has been ported. The other RotorS vehicles, the fixed-wing mo
 
 ## Known limits
 
-The firmware position controller (`crazyflie2_hovering_example`) has the same limits it has in ROS 1: the altitude oscillates for about 30 s after take-off, lateral waypoints are tracked poorly and in long flights the position slowly drifts. The Lee controller and the Internal Model Controller do not have this problem.
+The firmware position controller (`crazyflie2_hovering_example`) behaves as in ROS 1. It holds the hover well, also in long flights: after take-off the altitude overshoots by 10-15 cm and settles within about 40 s. It does not track lateral waypoints well, though: its attitude loop is too slow, so the drone overshoots the target and its yaw drifts. For trajectories use the Lee controller or the Internal Model Controller.
 
 The port was checked in simulation only, against the ROS 1 version. If you fly it on a real Crazyflie or find a difference with ROS 1, please open an [issue](https://github.com/gsilano/CrazyS/issues).
